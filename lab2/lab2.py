@@ -31,8 +31,10 @@ def _chunkify(seq: List[int], n_chunks: int) -> List[List[int]]:
     size = max(1, (n + n_chunks - 1) // n_chunks)
     return [seq[i : i + size] for i in range(0, n, size)]
 
+
 def _sort_chunk(chunk: List[int]) -> List[int]:
     return sorted(chunk)
+
 
 def parallel_sort(data: List[int], processes: Optional[int] = None) -> List[int]:
     """
